@@ -7,7 +7,7 @@ setup(
     name="movie-recommender",
     version="1.0.0",
     author="Stepan Sivitskii",
-    author_email="stepan.sivitsky@yandex.ru",
+    author_email="ssivitskii@outlook.com",
     description="A movie recommendation system using collaborative filtering",
     long_description=long_description,
     long_description_content_type="text/markdown",
