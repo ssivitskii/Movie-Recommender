@@ -1,9 +1,7 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/assets/readme/cover-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="docs/assets/readme/cover-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/cover-dark.svg">
-  <img src="docs/assets/readme/cover-light.svg" width="100%" alt="Movie Recommender — Finding the next film from past interactions">
-</picture>
+<p><picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/readme/cover-poster-mobile.svg">
+  <img src="docs/assets/readme/cover-poster.svg" width="100%" alt="Movie Recommender: top 10 lists by popularity use 5% of the films, SVD reaches 17%. MovieLens 100K, future period.">
+</picture></p>
 
 <p align="center">
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
